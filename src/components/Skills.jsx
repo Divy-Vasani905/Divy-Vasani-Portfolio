@@ -2,6 +2,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import { portfolioData } from "../constants/data";
 import { 
+  FaSwift,
   FaHtml5, 
   FaCss3Alt, 
   FaJs, 
@@ -17,6 +18,7 @@ import {
 } from "react-icons/si";
 
 const skillInfo = {
+  "Swift": { icon: FaSwift, color: "text-orange-600" },
   "HTML5": { icon: FaHtml5, color: "text-orange-500" },
   "CSS3": { icon: FaCss3Alt, color: "text-blue-500" },
   "Tailwind CSS": { icon: SiTailwindcss, color: "text-cyan-400" },

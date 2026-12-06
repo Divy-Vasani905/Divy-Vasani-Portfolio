@@ -1,9 +1,10 @@
 import Me from "../assets/me.JPG";
 import project1 from "../assets/project1.png";
 import project2 from "../assets/project2.png";
+import EasyInvoice from "../assets/EasyInvoice.png";
 import ChessMate from "../assets/ChessMate.png";
 import FruitMerge from "../assets/FruitMerge.png";
-import CV from "/Divy Vasani CV.pdf";
+import CV from "/Divy Vasani - iOS Developer intern.pdf";
 
 export const portfolioData = {
   profile: {
@@ -11,14 +12,21 @@ export const portfolioData = {
     cv: CV,
     roles: [
       "Hi, I'm Divy Vasani",
-      "Frontend Developer",
+      "iOS Developer",
       "React Developer",
       "React Native Developer",
     ],
-    description: "A creative frontend & mobile app developer passionate about building stunning, responsive web applications and high-performance mobile experiences using React & React Native. Turning ideas into beautiful, user-friendly digital products. Let’s make websites & mobile apps a more beautiful place together.",
+    description: "A creative frontend & iOS app developer passionate about building stunning, responsive applications and high-performance mobile experiences using swift & React Native. Turning ideas into beautiful, user-friendly digital products. Let’s make websites & iOS apps a more beautiful place together.",
     image: Me,
   },
   projects: [
+    {
+      title: "Easy Invoice Maker",
+      description: "Create a professional invoices from your phone with EasyInvoice Maker.",
+      image: EasyInvoice,
+      link: "https://play.google.com/store/apps/details?id=com.divyvasani.easyinvoicemaker",
+      tech: ["React Native", "TypeScript", "Firebase"],
+    },
     {
       title: "ChessMate",
       description: "A chess training app with tactical puzzles and interactive gameplay.",
@@ -30,7 +38,7 @@ export const portfolioData = {
       title: "FruitMerge",
       description: "A fun and engaging fruit-matching game built with React.",
       image: FruitMerge,
-      status: "Currently in Testing Phase",
+      link: "https://play.google.com/store/apps/details?id=com.mellomerge.codenova",
       tech: ["React Native", "JavaScript", "Firebase"],
     },
     {
@@ -76,6 +84,7 @@ export const portfolioData = {
     },
   ],
   skills: [
+    { skill: "Swift", level: 3.5 },
     { skill: "HTML5", level: 5 },
     { skill: "CSS3", level: 4.5 },
     { skill: "Tailwind CSS", level: 4.5 },
